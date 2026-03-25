@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Global News Viewport</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="container">
+        <canvas id="matrixCanvas"></canvas>
+        <div id="controls">
+            <div class="control-panel">
+                <div class="control-group">
+                    <label>Speed: <span id="speedValue">1.0</span></label>
+                    <input type="range" id="speed" min="0.1" max="3.0" step="0.1" value="1.0">
+                </div>
+                <div class="control-group">
+                    <label>News Stories: <span id="scaleValue">50</span></label>
+                    <input type="range" id="scale" min="10" max="200" step="10" value="50">
+                </div>
+                <div class="control-group">
+                    <label>Max Altitude: <span id="galaxiesValue">25</span></label>
+                    <input type="range" id="galaxies" min="4" max="8" step="0.5" value="4">
+                </div>
+                <div class="control-group">
+                    <label>
+                        <input type="checkbox" id="autoRotate"> Auto Orbit
+                    </label>
+                </div>
+                <div class="control-group">
+                    <label>
+                        <input type="checkbox" id="warpSpeed" checked> Show Connections
+                    </label>
+                </div>
+                <div class="control-group">
+                    <button id="resetCamera">Reset View</button>
+                </div>
+                <div class="control-group">
+                    <label>
+                        <input type="checkbox" id="useCountryAgents" checked> Country Agents
+                    </label>
+                </div>
+                <div class="control-group">
+                    <label>
+                        <input type="checkbox" id="enableMapboxGeo" checked> Mapbox Geocoding
+                    </label>
+                </div>
+                <div class="control-group">
+                    <button id="refreshAgents">Refresh News</button>
+                </div>
+                <div class="control-group">
+                    <div class="fps-display">FPS: <span id="fps">60</span></div>
+                </div>
+            </div>
+        </div>
+        <div id="info">
+            <p>🌍 Mouse: Orbit | Wheel: Zoom | WASD+QE: Navigate | Space: Reset</p>
+            <p>📰 3D Global News: Hover over stories to preview • Larger = more relevant</p>
+        </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
